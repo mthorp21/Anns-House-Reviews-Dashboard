@@ -33,6 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
 th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
 .up{color:var(--strong);font-weight:700}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.why div{background:#f5f6f8;border-radius:10px;padding:10px 12px;break-inside:avoid}.why b{display:block;font-size:14px;margin-bottom:2px}.why span{font-size:13px;color:var(--mut)}
 .foot{font-size:12px;color:var(--mut);margin-top:14px}
 .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;letter-spacing:.03em}
 .Strong{background:var(--strong)}.Average{background:var(--avg)}.Trouble{background:var(--trouble)}
@@ -54,7 +55,7 @@ body.pdf .dcw{display:block}
 .dcw .dc{display:inline-block;width:100%;break-inside:avoid;margin:0 0 12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
 .dcw .dc h2{font-size:16px;margin:0 0 4px}
 .dcw .kv{margin:8px 0}.dcw .kv b{font-size:15px}
-@media(max-width:820px){.tiles{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.row,.hd{grid-template-columns:96px 1fr 38px 40px 36px 48px 50px}}
+@media(max-width:820px){.why{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.row,.hd{grid-template-columns:96px 1fr 38px 40px 36px 48px 50px}}
 @media(max-width:480px){.kv{grid-template-columns:repeat(3,1fr)}.kv b{font-size:15px!important}.wrap{padding:14px 10px 30px}h1{font-size:22px}.tile .v{font-size:26px}.row,.hd{grid-template-columns:70px 1fr 32px 34px 30px 42px 40px;gap:3px}.hd{font-size:9px}.row .nm{font-size:12.5px}.num{font-size:12px}.pop{padding:14px}}
 </style></head><body>
 <div class="wrap">
@@ -74,6 +75,12 @@ body.pdf .dcw{display:block}
  <div class="card lst"><h2>Group view</h2><p class="read" id="gread"></p><h3>What is working</h3><ul id="gw"></ul><h3>What is breaking</h3><ul id="gb"></ul></div>
 </div>
 <div class="card"><h2>All time star ranking</h2><table id="at"><thead><tr><th>Store</th><th>Combined</th><th>Google</th><th>Google 1 and 2</th><th>Yelp</th><th>60 day</th></tr></thead><tbody></tbody></table></div>
+<div class="card" style="margin-top:14px"><h2>Why each rating matters</h2><div class="why">
+ <div><b>5 star</b><span>Loyal regular. Likely to return sooner.</span></div>
+ <div><b>4 star</b><span>Wanted to give us a 5 but something was off. Will return, just not as soon.</span></div>
+ <div><b>3 star</b><span>No man's land. Did not evoke any feeling in the guest.</span></div>
+ <div><b>1 and 2 star</b><span>The zone of defection. These guests are likely not to return.</span></div>
+</div></div>
 <div class="foot">Targets: 4.5 star average, 86% or more 5 star, 2% or less 3 star and 7% or less 1 and 2 star. Any miss is shown in red. Tiers: Strong is 4.6 or higher and 6% or less, Trouble is under 4.1 or 20% or more, Average is everything else. Stores under 20 reviews are small samples. Grand Blanc opened 11.16.26 and has no Yelp page yet, so its 60 day numbers use Google's star distribution. All time combined weights Google, Yelp by review count, and Yelp shows only a rounded rating. Google "a month ago" counts as 45 days. Guest claims are unverified. Internal use only.</div>
 <div class="dcw"><div class="grid" id="dg"></div></div>
 </div>
