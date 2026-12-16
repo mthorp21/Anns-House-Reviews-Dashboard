@@ -1,140 +1,926 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anna's House: Leadership Snapshot</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna's House: Leadership Snapshot 12.16.26</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
 <style>
-:root{--ink:#1d2430;--mut:#5d6877;--line:#e3e7ec;--bg:#f5f6f8;--card:#fff;--strong:#2f8f5b;--avg:#d99a2b;--trouble:#c8433b;--red:#c8433b;--dark:#1f2a37}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wrap{max-width:1180px;margin:0 auto;padding:22px 16px 40px}
-h1{font-size:26px;margin:0 0 4px}
-.src{color:var(--mut);font-size:13px;margin-bottom:14px}
-.tldr{background:var(--dark);color:#fff;border-radius:12px;padding:16px 18px;margin-bottom:14px}
-.tldr b{letter-spacing:.06em;font-size:12px;color:#9fb3c8;display:block;margin-bottom:4px}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.tile .v{font-size:30px;font-weight:700}.tile .k{color:var(--mut);font-size:13px}.tile .t{font-size:12px;color:var(--mut);margin-top:2px}
-.red{color:var(--red)}
-.cols{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;margin-bottom:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.card h2{font-size:16px;margin:0 0 10px}
-.row{display:grid;grid-template-columns:112px 1fr 40px 42px 38px 50px 54px;gap:6px;align-items:center;padding:7px 6px;border-radius:8px;cursor:pointer;border:0;background:none;width:100%;text-align:left;font:inherit;color:inherit}
-.row:hover,.row:focus-visible{background:#f0f3f7;outline:none}
-.row .nm{font-weight:600;font-size:14px}
-.bar{position:relative;height:12px;background:#eef1f4;border-radius:6px}
-.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}
-.bar u{position:absolute;top:-3px;bottom:-3px;border-left:2px dashed #7a8696;text-decoration:none}
-.num{font-variant-numeric:tabular-nums;text-align:right;font-size:13px}
-.hd{display:grid;grid-template-columns:112px 1fr 40px 42px 38px 50px 54px;gap:6px;color:var(--mut);font-size:11px;padding:0 6px 4px;text-transform:uppercase;letter-spacing:.04em}
-.hd span{white-space:nowrap}.hd span:nth-child(n+3){text-align:right}
-.read{font-size:14px;margin:0 0 10px}
-.lst h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:12px 0 4px}
-.lst ul{margin:0;padding-left:18px}.lst li{margin:3px 0;font-size:14px}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
-th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
-.up{color:var(--strong);font-weight:700}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.why div{background:#f5f6f8;border-radius:10px;padding:10px 12px;break-inside:avoid}.why b{display:block;font-size:14px;margin-bottom:2px}.why span{font-size:13px;color:var(--mut)}
-.foot{font-size:12px;color:var(--mut);margin-top:14px}
-.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;color:#fff;letter-spacing:.03em}
-.Strong{background:var(--strong)}.Average{background:var(--avg)}.Trouble{background:var(--trouble)}
-.sm{font-size:11px;color:var(--mut);margin-left:6px}
-#ov{position:fixed;inset:0;background:rgba(15,20,28,.62);display:none;align-items:center;justify-content:center;padding:14px;z-index:9}
-#ov.on{display:flex}
-.pop{background:#fff;border:3px solid #fff;box-shadow:0 0 0 6px rgba(255,255,255,.28),0 20px 60px rgba(0,0,0,.4);border-radius:16px;width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:18px;position:relative}
-.pop .x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--mut)}
-.pop h2{margin:0 0 6px;font-size:22px;padding-right:30px}
-.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
-.kv div{background:#f5f6f8;border-radius:10px;padding:8px;text-align:center}.kv b{display:block;font-size:18px}.kv span{font-size:11px;color:var(--mut)}
-.nav{display:flex;justify-content:space-between;margin-top:14px}
-.nav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
-.dc{display:none}
-body.pdf{background:#fff}body.pdf #ov{display:none!important}
-body.pdf .dcw{display:block}
-.dcw{display:none;margin-top:14px}
-.dcw .grid{column-count:3;column-gap:12px}
-.dcw .dc{display:inline-block;width:100%;break-inside:avoid;margin:0 0 12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
-.dcw .dc h2{font-size:16px;margin:0 0 4px}
-.dcw .kv{margin:8px 0}.dcw .kv b{font-size:15px}
-@media(max-width:820px){.why{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.row,.hd{grid-template-columns:96px 1fr 38px 40px 36px 48px 50px}}
-@media(max-width:480px){.kv{grid-template-columns:repeat(3,1fr)}.kv b{font-size:15px!important}.wrap{padding:14px 10px 30px}h1{font-size:22px}.tile .v{font-size:26px}.row,.hd{grid-template-columns:70px 1fr 32px 34px 30px 42px 40px;gap:3px}.hd{font-size:9px}.row .nm{font-size:12.5px}.num{font-size:12px}.pop{padding:14px}}
-</style></head><body>
-<div class="wrap">
-<h1>Anna's House: Leadership Snapshot</h1>
-<div class="src">Google and Yelp, last 60 days, pulled 12.14.26. Prepared by Mike Thorp, MHG.</div>
-<div class="tldr"><b>TLDR</b>Group sits at 4.50 stars and 9.8% low on 859 reviews in 60 days, flat against 12.07 and short of the 7% target. The 5 star share is 79.4% against an 86% target. Okemos and Milford are Strong. Four stores are in Trouble: Grand Ledge 33.3% low, Holland 25.0%, Ann Arbor 23.7% and Plainfield at 4.08 stars. Grand Blanc, open since 11.16.26, is already the second biggest volume at 173 reviews and sits at 13.9% low with waits and price leading the complaints.</div>
-<div class="tiles">
- <div class="tile"><div class="k">Group stars</div><div class="v" id="t1"></div><div class="t">Target 4.5</div></div>
- <div class="tile"><div class="k">5 star share</div><div class="v" id="t5"></div><div class="t">Target 86% or more</div></div>
- <div class="tile"><div class="k">3 star share</div><div class="v" id="t6"></div><div class="t">Target 2% or less</div></div>
- <div class="tile"><div class="k">Low share (1 and 2 star)</div><div class="v" id="t2"></div><div class="t">Target 7% or less</div></div>
- <div class="tile"><div class="k">Reviews in 60 days</div><div class="v" id="t3"></div><div class="t">14 stores</div></div>
- <div class="tile"><div class="k">Stores at 20% low or more</div><div class="v red" id="t4"></div><div class="t">Was 4 on 12.07</div></div>
-</div>
-<div class="cols">
- <div class="card"><h2>Store scorecard</h2><div class="hd"><span>Restaurant</span><span>Target 4.5</span><span>Stars</span><span>5&#9733;</span><span>3&#9733;</span><span>1&amp;2&#9733;</span><span># of Rev</span></div><div id="sc"></div></div>
- <div class="card lst"><h2>Group view</h2><p class="read" id="gread"></p><h3>What is working</h3><ul id="gw"></ul><h3>What is breaking</h3><ul id="gb"></ul></div>
-</div>
-<div class="card"><h2>All time star ranking</h2><table id="at"><thead><tr><th>Store</th><th>Combined</th><th>Google</th><th>Google 1 and 2</th><th>Yelp</th><th>60 day</th></tr></thead><tbody></tbody></table></div>
-<div class="card" style="margin-top:14px"><h2>Why each rating matters</h2><div class="why">
- <div><b>5 star</b><span>Loyal regular. Likely to return sooner.</span></div>
- <div><b>4 star</b><span>Wanted to give us a 5 but something was off. Will return, just not as soon.</span></div>
- <div><b>3 star</b><span>No man's land. Did not evoke any feeling in the guest.</span></div>
- <div><b>1 and 2 star</b><span>The zone of defection. These guests are likely not to return.</span></div>
-</div></div>
-<div class="foot">Targets: 4.5 star average, 86% or more 5 star, 2% or less 3 star and 7% or less 1 and 2 star. Any miss is shown in red. Tiers: Strong is 4.6 or higher and 6% or less, Trouble is under 4.1 or 20% or more, Average is everything else. Stores under 20 reviews are small samples. Grand Blanc opened 11.16.26 and has no Yelp page yet, so its 60 day numbers use Google's star distribution. All time combined weights Google, Yelp by review count, and Yelp shows only a rounded rating. Google "a month ago" counts as 45 days. Guest claims are unverified. Internal use only.</div>
-<div class="dcw"><div class="grid" id="dg"></div></div>
-</div>
-<div id="ov" aria-hidden="true"><div class="pop" role="dialog" aria-modal="true"><button class="x" aria-label="Close">&times;</button><div id="pc"></div><div class="nav"><button id="pv">Previous</button><button id="nx">Next</button></div></div></div>
-<script>
-const S=[{"n": "Milford", "at": {"g": 4.52, "gn": 859, "gl": 8.7, "y": 4.0, "yn": 225, "c": 4.41}, "a": 4.89, "l": 2.4, "s5": 95.1, "s3": 0.8, "c": 123, "tier": "Strong", "small": false, "rank": 1, "allrank": 5, "prev": [4.92, 1.5, 130], "read": "4.89 on 123 reviews with 2.4% low, the best store in the group again, down a touch from 4.92 on 12.07.", "w": ["Server Angie named in 8 reviews, Ashley in 2", "Friendly, attentive service comes up in 31 reviews", "Gluten free and vegan options praised in 5", "The room and atmosphere in 10"], "b": ["Wait time is the most frequent problem keyword, in 15 reviews", "Two Google 2 star reviews landed the same week", "Three Yelp 3 star reviews in the window"]}, {"n": "Okemos", "at": {"g": 4.55, "gn": 1997, "gl": 7.9, "y": 3.9, "yn": 356, "c": 4.45}, "a": 4.82, "l": 2.3, "s5": 92.4, "s3": 3.5, "c": 171, "tier": "Strong", "small": false, "rank": 2, "allrank": 3, "prev": [4.8, 3.4, 179], "read": "4.82 on 171 reviews with 2.3% low, up from 4.80 and the lowest share of 1 and 2 star reviews in the group.", "w": ["Riley named in 4 reviews", "Cinnamon roll praised in 8, French toast in 3", "Atmosphere and the room in 35 reviews", "Friendly service in 20, gluten free and vegan in 9"], "b": ["Wait time in 11 reviews, coffee comments in 8", "Four Google 1 star ratings in 60 days", "Cleanliness mentioned in 4"]}, {"n": "Northland", "at": {"g": 4.46, "gn": 534, "gl": 9.2, "y": 3.8, "yn": 91, "c": 4.36}, "a": 4.63, "l": 6.2, "s5": 83.5, "s3": 2.1, "c": 97, "tier": "Average", "small": false, "rank": 3, "allrank": 7, "prev": [4.6, 6.6, 106], "read": "4.63 on 97 reviews with 6.2% low, up from 4.60. Five of the six low ratings are on Google, so the gap to Strong is a handful of reviews.", "w": ["Atmosphere and the room in 5 reviews", "Friendly service in 5", "Large volume of 5 star reviews, 80 on Google"], "b": ["Wait time in 10 reviews, the most of any problem", "Five Google 1 star ratings", "One Yelp 1 star with no comment"]}, {"n": "Grandville", "at": {"g": 4.55, "gn": 3240, "gl": 5.2, "y": 4.2, "yn": 758, "c": 4.48}, "a": 4.62, "l": 6.9, "s5": 82.8, "s3": 3.4, "c": 29, "tier": "Average", "small": false, "rank": 4, "allrank": 2, "prev": [4.56, 7.4, 27], "read": "4.62 on 29 reviews with 6.9% low, up from 4.56 on a small sample. One Yelp 1 star and one 2 star drive the low share.", "w": ["Atmosphere in 3 reviews", "Friendly service in 2", "19 of 21 Google reviews are 5 star"], "b": ["One Yelp 1 star and one 2 star", "Wait time in 2 reviews", "Cold food in 1"]}, {"n": "East Beltline", "at": {"g": 4.52, "gn": 3790, "gl": 5.8, "y": 4.2, "yn": 1129, "c": 4.45}, "a": 4.58, "l": 7.5, "s5": 80.0, "s3": 2.5, "c": 40, "tier": "Average", "small": false, "rank": 5, "allrank": 4, "prev": [4.52, 8.3, 48], "read": "4.58 on 40 reviews with 7.5% low, up from 4.52 and down from 8.3%, with three low ratings on Google and none on Yelp.", "w": ["Friendly service in 4 reviews", "Portions praised in 2", "7 of 8 Yelp reviews are 5 star"], "b": ["Guest claim of raw chicken on a 1 star Google review", "Waitlist rules confused one guest, who arrived to find the online waitlist did not hold a place", "Americano called watery by one guest", "Wait time in 5 reviews"]}, {"n": "Westland", "at": {"g": 4.35, "gn": 3310, "gl": 9.7, "y": 3.9, "yn": 1025, "c": 4.25}, "a": 4.56, "l": 5.9, "s5": 76.5, "s3": 2.9, "c": 34, "tier": "Average", "small": false, "rank": 6, "allrank": 12, "prev": [4.57, 5.7, 35], "read": "4.56 on 34 reviews with 5.9% low, flat against 4.57. Both low ratings are on Google, none on Yelp.", "w": ["Friendly service in 8 reviews", "Atmosphere in 5, gluten free options in 3", "25 of 31 Google reviews are 5 star"], "b": ["Two Google 1 star ratings", "Wait time in 4 reviews", "Cleanliness in 2"]}, {"n": "Kalamazoo", "at": {"g": 4.2, "gn": 2533, "gl": 13.2, "y": 3.8, "yn": 716, "c": 4.11}, "a": 4.36, "l": 12.8, "s5": 71.8, "s3": 2.6, "c": 39, "tier": "Average", "small": false, "rank": 7, "allrank": 14, "prev": [4.28, 15.0, 40], "read": "4.36 on 39 reviews with 12.8% low, up from 4.28. Order accuracy and slow tickets show up in the low reviews, plus one card acceptance complaint.", "w": ["Friendly service in 7 reviews", "Atmosphere in 3, gluten free in 2", "24 of 34 Google reviews are 5 star"], "b": ["Order not ready on arrival and a 30 minute extra wait", "Missing sauerkraut and silverware on a Reuben, one hair in a dish", "Guest says cards and tap are not accepted", "Wait time in 4 reviews"]}, {"n": "Byron Center", "at": {"g": 4.69, "gn": 302, "gl": 5.0, "y": 4.1, "yn": 82, "c": 4.56}, "a": 4.35, "l": 11.8, "s5": 70.6, "s3": 0.0, "c": 17, "tier": "Average", "small": true, "rank": 8, "allrank": 1, "prev": [4.35, 11.8, 17], "read": "4.35 on 17 reviews with 11.8% low, unchanged from 12.07. Small sample, two Google 1 star ratings set the share.", "w": ["Hash and Benedict praised", "Atmosphere in 2 reviews", "12 of 16 Google reviews are 5 star"], "b": ["Portion and price complaints from two Google 1 star guests", "Wait time in 4 reviews"]}, {"n": "Grand Blanc", "at": {"g": 4.26, "gn": 173, "gl": 13.9, "y": null, "yn": null, "c": 4.26}, "a": 4.26, "l": 13.9, "s5": 69.9, "s3": 8.1, "c": 173, "tier": "Average", "small": false, "rank": 9, "allrank": 11, "prev": [4.34, 11.6, 146], "read": "4.26 on 173 reviews with 13.9% low, down from 4.34. Open since 11.16.26, so every Google review counts. Waits, price and food temperature lead the low reviews.", "w": ["Atmosphere and the room in 26 reviews", "Friendly service in 12", "Hash and loaded tots praised in 8", "Cinnamon roll and French toast in 3 each"], "b": ["Wait time in 22 reviews, including a 1.5 hour waitlist and a 45 minute seating", "Price comes up in 11 reviews, 9 of them 3 star or lower", "Cold or dry food in 8", "Seating and bar seating fairness in 8", "Eggs Benedict and hash browns underdone"]}, {"n": "Grand Haven", "at": {"g": 4.35, "gn": 844, "gl": 10.8, "y": 4.0, "yn": 163, "c": 4.29}, "a": 4.25, "l": 16.7, "s5": 75.0, "s3": 8.3, "c": 12, "tier": "Average", "small": true, "rank": 10, "allrank": 9, "prev": [4.31, 15.4, 13], "read": "4.25 on 12 reviews with 16.7% low. Small sample, two low ratings, one on a wrong order and one on delivery items left out.", "w": ["9 of 12 Google reviews are 5 star", "One server called sweet by a low rating guest", "Atmosphere in 1"], "b": ["Wrong order and a long ticket in an empty room", "Delivery missing syrup and jelly", "Price in 2 reviews"]}, {"n": "Plainfield", "at": {"g": 4.41, "gn": 2122, "gl": 8.2, "y": 4.0, "yn": 525, "c": 4.33}, "a": 4.08, "l": 16.0, "s5": 64.0, "s3": 8.0, "c": 25, "tier": "Trouble", "small": false, "rank": 11, "allrank": 8, "prev": [3.83, 21.7, 23], "read": "4.08 on 25 reviews with 16.0% low, up from 3.83 and out of the 20% zone, but still under 4.1 on a small sample.", "w": ["13 of 17 Google reviews are 5 star", "Friendly service and gluten free each in 1", "Hash browns praised once"], "b": ["Slow service at a 1:30 table, yolk broken, hash browns not cooked", "Guest says prices rose while quality dropped", "Wait time in 3 reviews"]}, {"n": "Ann Arbor", "at": {"g": 4.27, "gn": 1587, "gl": 12.7, "y": 4.0, "yn": 792, "c": 4.18}, "a": 3.92, "l": 23.7, "s5": 60.5, "s3": 10.5, "c": 38, "tier": "Trouble", "small": false, "rank": 12, "allrank": 13, "prev": [3.9, 23.8, 42], "read": "3.92 on 38 reviews with 23.7% low, flat against 3.90. Slow service, bland food and one allergen claim lead the low reviews.", "w": ["Atmosphere and the room in 11 reviews", "Friendly service in 8", "Portions in 4, gluten free options in 4"], "b": ["Servers slow to the table and to refills, waits quoted 30 and ran 45", "Bland food and small portion in one review", "Allergen claim: egg in a syrup not marked, 1 star", "Wait time in 10 reviews"]}, {"n": "Holland", "at": {"g": 4.47, "gn": 1709, "gl": 7.5, "y": 4.1, "yn": 530, "c": 4.38}, "a": 3.89, "l": 25.0, "s5": 57.1, "s3": 3.6, "c": 28, "tier": "Trouble", "small": false, "rank": 13, "allrank": 6, "prev": [4.04, 20.0, 25], "read": "3.89 on 28 reviews with 25.0% low, down from 4.04. Cold or burnt food, long waits and one allergen claim drive it, plus two Yelp 1 star ratings.", "w": ["Gluten free and dairy free options praised in 7 reviews", "Cinnamon roll in 2, hash in 3", "Atmosphere in 4, friendly service in 3"], "b": ["Breakfast lasagna burnt, eggs grey, cold bacon and hash browns", "Hour wait to be served", "Guest claims onions were added to a delivery order after a remove request", "Price in one 2 star review"]}, {"n": "Grand Ledge", "at": {"g": 4.35, "gn": 352, "gl": 12.8, "y": 3.4, "yn": 32, "c": 4.27}, "a": 3.76, "l": 33.3, "s5": 57.6, "s3": 6.1, "c": 33, "tier": "Trouble", "small": false, "rank": 14, "allrank": 10, "prev": [3.88, 30.3, 33], "read": "3.76 on 33 reviews with 33.3% low, the worst in the group and down from 3.88. Cold food, wrong or missing items and off premise delays repeat.", "w": ["18 of 31 Google reviews are 5 star", "French toast and hash praised in 3 reviews each", "Friendly service in 3"], "b": ["Cold cinnamon roll and cold omelette, missing sandwich items", "Hollandaise problems on two visits from a chef guest", "Online order took 40 extra minutes", "Server on phone, Nutella missing from a yogurt bowl", "Rude or manager complaints in 4 reviews"]}];
-const G={"n": "All 14 stores", "a": 4.5, "l": 9.8, "s5": 79.4, "s3": 4.3, "c": 859, "comb": 4.34, "combn": 29776, "prev": [4.52, 9.3, 864], "read": "4.50 on 859 reviews with 9.8% low, a hair under 12.07 (4.52 and 9.3%). Okemos, Milford and Northland carry the group while Grand Ledge, Holland, Ann Arbor and Plainfield pull it down. Grand Blanc has 173 reviews at 13.9% low, the biggest single volume risk.", "w": ["Milford 4.89 and Okemos 4.82 are Strong on volume, 294 reviews between them", "Server Angie at Milford (8 mentions) and Riley at Okemos (4) are named most", "Atmosphere, friendly service and gluten free or vegan options are the most repeated praise", "Cinnamon roll, French toast and hash are the dishes guests name"], "b": ["Wait time is the top problem keyword, 22 reviews at Grand Blanc, 15 at Milford, 11 at Okemos, 10 each at Northland and Ann Arbor", "Food temperature and execution at Grand Ledge, Holland and Grand Blanc: cold, burnt or underdone plates", "Price comes up in 11 Grand Blanc reviews, 9 of them 3 star or lower", "Two allergen claims (Holland onions on a delivery order, Ann Arbor egg in a syrup) and one raw chicken claim at East Beltline, all unverified"]};
-const TC={Strong:'#2f8f5b',Average:'#d99a2b',Trouble:'#c8433b'};
-const f2=x=>x.toFixed(2),f1=x=>x.toFixed(1);
-const lowCls=l=>l>7?' red':'';
-const s5Cls=v=>v<86?' red':'';const s3Cls=v=>v>2?' red':'';
-const delta=(a,p)=>{const d=a-p;return (d>0?'+':d<0?'-':'')+Math.abs(d).toFixed(2).replace(/^0\./,'0.')};
-function detail(s,full){
- const li=a=>a.map(x=>'<li>'+x+'</li>').join('');
- const tag=s.tier?'<span class="tag '+s.tier+'">'+s.tier.toUpperCase()+'</span>'+(s.small?'<span class="sm">Small sample</span>':''):'';
- const ar=s.at?'Rank '+s.rank+' of 14 on 60 day stars':'';
- const kv='<div class="kv"><div><b>'+f2(s.a)+'</b><span>Stars 60 days</span></div><div><b class="'+s5Cls(s.s5).trim()+'">'+f1(s.s5)+'%</b><span>5 star, target 86%</span></div><div><b class="'+s3Cls(s.s3).trim()+'">'+f1(s.s3)+'%</b><span>3 star, target 2%</span></div><div><b class="'+(s.l>7?'red':'')+'">'+f1(s.l)+'%</b><span>1 and 2 star, target 7%</span></div><div><b>'+s.c+'</b><span>Reviews</span></div><div><b>'+(s.at?f2(s.at.c):f2(s.comb))+'</b><span>All time'+(s.at?', rank '+s.allrank:'')+'</span></div></div>';
- const prev=s.prev?'<div class="src" style="margin:0">12.07: '+f2(s.prev[0])+' stars, '+f1(s.prev[1])+'% low, '+s.prev[2]+' reviews. '+ar+'</div>':'';
- const at=s.at?'<div class="src" style="margin:6px 0 0">All time: Google '+f2(s.at.g)+' on '+s.at.gn.toLocaleString()+' ('+f1(s.at.gl)+'% low)'+(s.at.y?', Yelp '+s.at.y.toFixed(1)+' on '+s.at.yn.toLocaleString():', no Yelp page yet')+'.</div>':'';
- return '<h2>'+s.n+' '+tag+'</h2>'+prev+kv+'<p class="read">'+s.read+'</p><div class="lst"><h3>What is working</h3><ul>'+li(s.w)+'</ul><h3>What is breaking</h3><ul>'+li(s.b)+'</ul></div>'+at;
+:root {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --ink: #1B2A33;
+  --muted: #5E6B72;
+  --line: #DCE5E8;
+  --primary: #C4161C;
+  --accent: #17616E;
+  --hs: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%238CB3BA' d='M0 18h6l6-6v6h6l-6 6H0zM24 18v6h-6zM24 0l-6 6h-6l6-6zM12 0v6L0 18v-6l6-6H0V0z'/%3E%3C/svg%3E");
+  --ok: #3F7A2C; --ok-bg: #EAF5E3;
+  --warn: #8A5A00; --warn-bg: #FDF4D6;
+  --bad: #B0141A; --bad-bg: #FCE6E5;
+  --info: #17616E; --info-bg: #E3F5F7;
+  --r: 12px;
+  --shadow: 0 1px 2px rgb(0 0 0 / .05), 0 8px 24px rgb(31 65 85 / .08);
 }
-document.getElementById('t1').textContent=f2(G.a);
-const t2=document.getElementById('t2');t2.textContent=f1(G.l)+'%';if(G.l>7)t2.classList.add('red');
-const t5=document.getElementById('t5');t5.textContent=f1(G.s5)+'%';if(G.s5<86)t5.classList.add('red');
-const t6=document.getElementById('t6');t6.textContent=f1(G.s3)+'%';if(G.s3>2)t6.classList.add('red');
-document.getElementById('t3').textContent=G.c;
-document.getElementById('t4').textContent=S.filter(s=>s.l>=20).length;
-document.getElementById('gread').textContent=G.read;
-document.getElementById('gw').innerHTML=G.w.map(x=>'<li>'+x+'</li>').join('');
-document.getElementById('gb').innerHTML=G.b.map(x=>'<li>'+x+'</li>').join('');
-const sc=document.getElementById('sc');
-S.forEach((s,i)=>{
- const b=document.createElement('button');b.className='row';b.setAttribute('aria-label','Open '+s.n);
- const lo=3.5,hi=5,w=Math.max(2,Math.min(100,(s.a-lo)/(hi-lo)*100)),t=(4.5-lo)/(hi-lo)*100;
- b.innerHTML='<span class="nm">'+s.n+(s.small?'<span class="sm">small</span>':'')+'</span><span class="bar"><i style="width:'+w+'%;background:'+TC[s.tier]+'"></i><u style="left:'+t+'%"></u></span><span class="num">'+f2(s.a)+'</span><span class="num'+s5Cls(s.s5)+'">'+Math.round(s.s5)+'%</span><span class="num'+s3Cls(s.s3)+'">'+Math.round(s.s3)+'%</span><span class="num'+lowCls(s.l)+'">'+f1(s.l)+'%</span><span class="num">'+s.c+'</span>';
- b.onclick=()=>openPop(i);sc.appendChild(b);
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: #FFFFFF; color: var(--ink); font: 14px/1.45 "Outfit", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+.houndstooth { background-color: #FFFFFF; background-image: var(--hs); background-size: 30px 30px; padding: 18px 0; }
+.rail { height: 8px; background: #E6EEF0; border-block: 1px solid var(--line); }
+.wrap { max-width: 1160px; margin-inline: auto; padding-inline: 18px; }
+.head-card { background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px 20px; }
+h1 { margin: 0 0 4px; font-size: clamp(22px, 3vw, 32px); font-weight: 700; line-height: 1.1; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+
+/* Navigation Tabs */
+.nav-bar { background: #FFFFFF; border-bottom: 2px solid var(--line); }
+.tabs { display: flex; gap: 6px; padding-top: 6px; overflow-x: auto; }
+.tab-btn {
+  appearance: none; background: transparent; border: 0; border-bottom: 3px solid transparent;
+  margin-bottom: -2px; padding: 10px 16px; min-height: 44px; font: 600 14px/1 "Outfit", sans-serif;
+  color: var(--muted); cursor: pointer; white-space: nowrap; transition: color .12s, border-color .12s;
+}
+.tab-btn:hover { color: var(--ink); }
+.tab-btn[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--primary); }
+.tab-panel[hidden] { display: none; }
+
+main { padding: 18px 0 28px; display: grid; gap: 16px; }
+.tldr { background: #1B2A33; color: #FFFFFF; border-radius: var(--r); padding: 14px 18px; }
+.tldr-lbl { font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #8CB3BA; margin-bottom: 4px; }
+.tldr p { margin: 0; font-size: 14px; line-height: 1.45; }
+.stats { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.stats-4 { display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stat { background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); padding: 12px 14px; display: grid; gap: 2px; }
+.stat span { font-size: 12px; color: var(--muted); font-weight: 600; }
+.stat b { font-size: 26px; font-weight: 700; line-height: 1.1; }
+.stat em { font-style: normal; font-size: 12px; color: var(--muted); font-weight: 600; }
+.up { color: var(--ok) !important; font-weight: 700; }
+.down, .miss { color: var(--bad) !important; font-weight: 700; }
+.rev-small { background: var(--warn-bg); color: var(--warn); padding: 2px 7px; border-radius: 6px; font-weight: 700; display: inline-block; }
+.split { display: grid; gap: 16px; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; }
+.split-social { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; }
+@media (max-width: 900px) { .split, .split-social { grid-template-columns: minmax(0, 1fr); } }
+.card { background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px; }
+.card h2 { margin: 0 0 10px; font-size: 17px; font-weight: 700; }
+.sc-hint { font-size: 12px; color: var(--muted); margin: -4px 0 10px; }
+
+/* Desktop Scorecard Table */
+.sc-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.sc-table th { text-align: left; font-size: 11px; font-weight: 700; color: var(--accent); background: #EEF6F7; padding: 7px 8px; letter-spacing: .04em; }
+.sc-table th.num, .sc-table td.num { text-align: right; }
+.sc-row { cursor: pointer; transition: background-color .12s; }
+.sc-row:hover td { background: #F6FAFB; }
+.sc-row td { padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: middle; }
+.sc-name { font-weight: 600; white-space: nowrap; }
+.sc-bar-cell { width: 32%; min-width: 90px; }
+.bar-track { position: relative; height: 9px; background: #EEF3F5; border-radius: 999px; overflow: visible; width: 100%; }
+.bar-fill { height: 100%; border-radius: 999px; }
+.target-line { position: absolute; top: -3px; bottom: -3px; width: 0; border-left: 1.5px dashed #1B2A33; opacity: .65; }
+
+/* Mobile Scorecard Cards */
+.sc-mobile { display: none; }
+.sc-mcard { width: 100%; text-align: left; background: #FFFFFF; border: 0; border-top: 1px solid var(--line); padding: 12px 4px; font: inherit; color: inherit; cursor: pointer; display: grid; gap: 7px; }
+.sc-mcard:first-child { border-top: 0; }
+.sc-mcard:active { background: #F6FAFB; }
+.sc-mtop { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.sc-mname { font-size: 15px; font-weight: 700; color: var(--ink); }
+.sc-mright { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.sc-mavg { font-size: 16px; font-weight: 700; }
+.sc-mrev { font-size: 12px; color: var(--muted); font-weight: 600; }
+.sc-mmeta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); }
+.sc-mmeta span b { color: var(--ink); font-weight: 600; }
+
+.gv-read { margin: 0 0 12px; font-size: 13.5px; }
+.sec-lbl { font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--accent); margin: 10px 0 4px; }
+.sec-lbl.bad { color: var(--bad); }
+.gv-list { margin: 0 0 8px; padding-left: 16px; display: grid; gap: 5px; font-size: 13px; }
+
+/* Desktop All-time & Social Tables */
+.all-wrap { overflow-x: auto; }
+.all-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.all-table th { text-align: left; font-size: 11px; font-weight: 700; color: var(--accent); background: #EEF6F7; padding: 8px 10px; letter-spacing: .04em; white-space: nowrap; }
+.all-table th.num, .all-table td.num { text-align: right; }
+.all-table td { padding: 7px 10px; border-top: 1px solid var(--line); }
+.sum-row td { background: #F6FAFB; border-top: 2px solid var(--line); }
+.up-arr { color: var(--ok); font-size: 11px; margin-left: 3px; }
+
+/* Mobile Stacked Cards */
+.all-mobile { display: none; }
+.at-mcard { border-top: 1px solid var(--line); padding: 10px 2px; display: grid; gap: 4px; }
+.at-mcard:first-child { border-top: 0; }
+.at-mcard.sum { background: #F6FAFB; padding: 10px 10px; border-radius: 8px; border-top: 0; margin-top: 4px; }
+.at-mtop { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.at-mname { font-size: 14px; font-weight: 700; }
+.at-mcomb { font-size: 14px; font-weight: 700; }
+.at-mgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 10px; font-size: 12px; color: var(--muted); }
+.at-mgrid b { color: var(--ink); font-weight: 600; }
+
+/* Social Form & Controls */
+.form-grid { display: grid; gap: 10px; }
+.form-2 { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+.fld { display: grid; gap: 4px; font-size: 12.5px; font-weight: 600; color: var(--ink); }
+.fld input {
+  font: 15px/1.3 "Outfit", sans-serif; color: var(--ink); background: #FFFFFF;
+  border: 1.5px solid var(--line); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 100%;
+}
+.fld input:focus { outline: 3px solid #EBCB48; border-color: var(--primary); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 4px; }
+.btn-primary {
+  background: var(--primary); color: #FFFFFF; border: 0; border-radius: 999px;
+  min-height: 44px; padding: 10px 18px; font: 600 14px/1 "Outfit", sans-serif; cursor: pointer;
+}
+.btn-sec {
+  background: #FFFFFF; color: var(--ink); border: 1.5px solid var(--line); border-radius: 999px;
+  min-height: 38px; padding: 8px 14px; font: 600 13px/1 "Outfit", sans-serif; cursor: pointer;
+}
+.btn-sec:hover { background: #F6FAFB; }
+.btn-del {
+  background: transparent; color: var(--bad); border: 1px solid var(--line); border-radius: 999px;
+  padding: 4px 10px; font: 600 11.5px/1 "Outfit", sans-serif; cursor: pointer;
+}
+.delta-pill { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; margin-left: 4px; }
+.delta-pill.up { background: var(--ok-bg); color: var(--ok); }
+.delta-pill.down { background: var(--bad-bg); color: var(--bad); }
+.delta-pill.flat { background: #EEF3F5; color: var(--muted); }
+.soc-head-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.soc-head-row h2 { margin: 0; }
+.empty-box { padding: 20px 12px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; font-size: 13px; }
+
+.why-grid { display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.why-tile { background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; box-shadow: var(--shadow); }
+.why-tile b { display: block; font-size: 14px; margin-bottom: 3px; color: var(--accent); }
+.why-tile p { margin: 0; font-size: 12.5px; color: var(--muted); }
+.foot { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
+
+/* Modal */
+.modal-backdrop { position: fixed; inset: 0; background: rgb(17 28 36 / .62); display: none; align-items: center; justify-content: center; padding: 14px; z-index: 100; }
+.modal-backdrop.open { display: flex; }
+.modal { background: #FFFFFF; border: 3px solid #FFFFFF; box-shadow: 0 0 0 4px rgb(255 255 255 / .28), 0 20px 50px rgb(0 0 0 / .35); border-radius: 16px; width: min(640px, 100%); max-height: 92vh; overflow-y: auto; padding: 18px; display: grid; gap: 12px; }
+.m-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.m-top h2 { margin: 0; font-size: 22px; }
+.spacer { flex: 1; }
+.badge { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+.badge.ok { color: var(--ok); background: var(--ok-bg); }
+.badge.warn { color: var(--warn); background: var(--warn-bg); }
+.badge.bad { color: var(--bad); background: var(--bad-bg); }
+.badge.info { color: var(--info); background: var(--info-bg); }
+.m-close { border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); border-radius: 999px; width: 38px; height: 38px; font: 700 16px/1 "Outfit", sans-serif; cursor: pointer; }
+.m-metrics { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mm { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: #FAFDFE; }
+.mm b { display: block; font-size: 18px; line-height: 1.1; }
+.mm span { font-size: 11.5px; color: var(--muted); }
+.m-nav { display: flex; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+.m-btn { border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); border-radius: 999px; min-height: 44px; padding: 10px 18px; font: 600 14px/1 "Outfit", sans-serif; cursor: pointer; }
+.m-btn:hover { background: #F2F7F8; }
+
+@media (max-width: 720px) {
+  .wrap { padding-inline: 12px; }
+  .houndstooth { padding: 12px 0; background-size: 24px 24px; }
+  .head-card { padding: 12px 14px; }
+  main { padding: 12px 0 24px; gap: 12px; }
+  .stats, .stats-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .stat { padding: 10px 12px; }
+  .stat b { font-size: 22px; }
+  .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .card { padding: 14px 12px; }
+  .sc-table { display: none; }
+  .sc-mobile { display: block; }
+  .all-wrap { display: none; }
+  .all-mobile { display: block; }
+}
+
+@media (max-width: 480px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .m-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .modal-backdrop { padding: 8px; }
+  .modal { padding: 14px; border-radius: 14px; }
+  .m-nav { gap: 8px; }
+  .m-btn { flex: 1; text-align: center; }
+  .form-2 { grid-template-columns: 1fr; }
+}
+
+.print-cards { display: none; }
+@page { size: letter; margin: 0.3in; }
+@media print {
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body { background: #FFFFFF !important; }
+  nav, .tabs, .tab-bar, #panelSocial, .modal-backdrop, .sc-mobile, .all-mobile, .sc-hint { display: none !important; }
+  #panelReviews { display: block !important; max-width: 100% !important; padding: 0 !important; }
+  .hdr, #panelReviews > *:not(#printCards) {
+    zoom: 0.46;
+  }
+  .hdr { padding: 8px 12px !important; }
+  .hdr-inner { padding: 8px 14px !important; border-radius: 10px !important; }
+  .wrap { padding: 4px 0 !important; }
+  .tldr { padding: 8px 12px !important; margin-bottom: 8px !important; }
+  .stats-6 { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 7px !important; margin-bottom: 8px !important; }
+  .stat { padding: 7px 10px !important; }
+  .split { display: grid !important; grid-template-columns: 1.15fr 1fr !important; gap: 8px !important; margin-bottom: 8px !important; }
+  .card { padding: 8px 10px !important; break-inside: avoid; }
+  .sc-table { display: table !important; }
+  .all-wrap { display: block !important; }
+  .why-grid { display: grid !important; grid-template-columns: repeat(4, 1fr) !important; gap: 7px !important; margin-bottom: 6px !important; }
+  .print-cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    page-break-before: always;
+    break-before: page;
+    zoom: 0.84;
+  }
+  .p-card {
+    border: 1px solid #D5DEE0;
+    border-radius: 7px;
+    padding: 6px 8px;
+    background: #FFFFFF;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    font-size: 8.2px;
+    line-height: 1.26;
+  }
+  .p-top { display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-bottom: 3px; }
+  .p-name { font-weight: 700; font-size: 10.5px; color: #111111; }
+  .p-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin-bottom: 3px; }
+  .p-box { background: #F8F6F0; border-radius: 4px; padding: 2px 4px; }
+  .p-box span { display: block; font-size: 7px; color: #64748B; text-transform: uppercase; }
+  .p-box b { font-size: 9.5px; color: #111111; }
+  .p-base { font-size: 7.8px; color: #475569; margin-bottom: 3px; }
+  .p-sec { margin-top: 2px; }
+  .p-sec b { font-size: 8px; color: #111111; }
+  .p-sec ul { margin: 1px 0 0 11px; padding: 0; }
+  .p-sec li { margin-bottom: 1px; }
+  .p-all { margin-top: 3px; padding-top: 2px; border-top: 1px solid #E2E8F0; font-size: 7.5px; color: #64748B; }
+}
+</style>
+</head>
+<body>
+<header class="houndstooth">
+  <div class="wrap">
+    <div class="head-card">
+      <h1>Anna's House: Leadership Snapshot</h1>
+      <p class="meta">Google and Yelp, last 60 days, pulled 12.16.26.</p>
+    </div>
+  </div>
+</header>
+<div class="rail"></div>
+<nav class="nav-bar" aria-label="Dashboard sections">
+  <div class="wrap tabs" role="tablist">
+    <button class="tab-btn" id="tabBtnReviews" role="tab" aria-selected="true" aria-controls="panelReviews" type="button">Review Snapshot</button>
+    <button class="tab-btn" id="tabBtnSocial" role="tab" aria-selected="false" aria-controls="panelSocial" type="button">Social Follower Tracker</button>
+  </div>
+</nav>
+
+<main class="wrap tab-panel" id="panelReviews" role="tabpanel" aria-labelledby="tabBtnReviews">
+  <section class="tldr">
+    <div class="tldr-lbl">TLDR</div>
+    <p>Group sits at 4.49 stars and 9.8% low on 845 reviews in 60 days, nearly flat against 4.50 and 9.8% on 12.14.26 and still short of the 7% low target. The 5 star share is 79.1% against an 86% target. Milford (4.88) and Okemos (4.83) remain Strong. Four stores are in Trouble: Grand Ledge at 33.3% low, Holland at 21.4%, Ann Arbor at 21.2% and Plainfield at 4.08 stars. Grand Blanc now has 185 reviews including 6 new Yelp reviews and sits at 4.23 stars and 14.6% low.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span>Group stars</span><b class="miss">4.49</b><em>Target 4.5 (was 4.50)</em></div>
+    <div class="stat"><span>5 star share</span><b class="miss">79.1%</b><em>Target 86% or more (was 79.4%)</em></div>
+    <div class="stat"><span>3 star share</span><b class="miss">4.5%</b><em>Target 2% or less (was 4.3%)</em></div>
+    <div class="stat"><span>Low share (1 and 2 star)</span><b class="miss">9.8%</b><em>Target 7% or less (was 9.8%)</em></div>
+    <div class="stat"><span>Reviews in 60 days</span><b>845</b><em>14 stores (was 859)</em></div>
+    <div class="stat"><span>Stores at 20% low or more</span><b>3</b><em>Holland, Ann Arbor, Grand Ledge</em></div>
+  </section>
+
+  <section class="split">
+    <div class="card">
+      <h2>Store scorecard</h2>
+      <p class="sc-hint">Tap any store for full notes and baseline deltas.</p>
+      <table class="sc-table">
+        <thead>
+          <tr>
+            <th>RESTAURANT</th>
+            <th>TARGET 4.5</th>
+            <th class="num">STARS</th>
+            <th class="num">5</th>
+            <th class="num">3</th>
+            <th class="num">LOW</th>
+            <th class="num"># OF REV</th>
+          </tr>
+        </thead>
+        <tbody id="scoreRows"></tbody>
+      </table>
+      <div class="sc-mobile" id="scoreMobile"></div>
+    </div>
+
+    <div class="card">
+      <h2>Group view</h2>
+      <p class="gv-read">4.49 on 845 reviews with 9.8% low, holding steady against 12.14.26 (4.50 and 9.8%). Milford and Okemos carry the group while Grand Ledge, Holland, Ann Arbor and Plainfield pull it down. Grand Blanc leads volume at 185 reviews with 14.6% low.</p>
+      <div class="sec-lbl">WHAT IS WORKING</div>
+      <ul class="gv-list">
+        <li>Milford 4.88 and Okemos 4.83 are Strong on volume, 288 reviews between them</li>
+        <li>Server Angie at Milford (73 mentions), Ashley (15) and Riley at Okemos (13) lead staff praise</li>
+        <li>Friendly service appears in 311 reviews, food quality in 207 and atmosphere in 99</li>
+        <li>Gluten free and allergy care praised in 44 reviews, coffee and drinks in 56</li>
+      </ul>
+      <div class="sec-lbl bad">WHAT IS BREAKING</div>
+      <ul class="gv-list">
+        <li>Wait time is the top problem keyword in 53 reviews, led by Grand Blanc, Ann Arbor and Okemos</li>
+        <li>Cold, burnt or underdone plates appear in 35 reviews across Grand Blanc, Grand Ledge and Okemos</li>
+        <li>Price and portion value raised in 35 reviews, 19 of them 3 star or lower</li>
+        <li>Unverified allergen claims at Northland and Holland, plus one raw chicken claim at East Beltline</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>All time star ranking</h2>
+    <div class="all-wrap">
+      <table class="all-table">
+        <thead>
+          <tr>
+            <th>STORE</th>
+            <th class="num">COMBINED</th>
+            <th>GOOGLE</th>
+            <th class="num">GOOGLE 1 AND 2</th>
+            <th>YELP</th>
+            <th class="num">60 DAY</th>
+          </tr>
+        </thead>
+        <tbody id="allRows"></tbody>
+      </table>
+    </div>
+    <div class="all-mobile" id="allMobile"></div>
+  </section>
+
+  <section class="why-grid">
+    <div class="why-tile"><b>5 star</b><p>Loyal regular. Likely to return sooner.</p></div>
+    <div class="why-tile"><b>4 star</b><p>Wanted to give us a 5 but something was off. Will return, just not as soon.</p></div>
+    <div class="why-tile"><b>3 star</b><p>No man's land. Did not evoke any feeling in the guest.</p></div>
+    <div class="why-tile"><b>1 and 2 star</b><p>The zone of defection. These guests are likely not to return.</p></div>
+  </section>
+
+  <footer class="foot">
+    Targets: 4.5 star average, 86% or more 5 star, 2% or less 3 star and 7% or less 1 and 2 star. Any miss is shown in red. Tiers: Strong is 4.6 or higher and 6% or less, Trouble is under 4.1 or 20% or more, Average is everything else. Yellow review counts under 20 are small samples. Grand Blanc opened 11.16.26, so its 60 day numbers use Google's full star distribution plus 6 newly indexed Yelp reviews. All time combined weights Google and Yelp by review count, and Yelp shows only a rounded rating. Google "a month ago" counts as 45 days. Guest claims are unverified. Internal use only.
+  </footer>
+  <section id="printCards" class="print-cards"></section>
+</main>
+
+<main class="wrap tab-panel" id="panelSocial" role="tabpanel" aria-labelledby="tabBtnSocial" hidden>
+  <section class="tldr">
+    <div class="tldr-lbl">TLDR</div>
+    <p id="socTldr">Log weekly follower totals for Facebook, Instagram, TikTok and Google below to track current counts and weekly gained or lost across all four channels.</p>
+  </section>
+
+  <section class="stats-4" id="socStats"></section>
+
+  <section class="stats-4" id="engStats" style="margin-top:12px;"></section>
+
+  <section class="card" style="margin-bottom:16px;">
+    <div class="soc-head-row">
+      <h2>Post engagement (likes and comments)</h2>
+      <span class="meta">Pulled 12.16.26 from recent public posts</span>
+    </div>
+    <p class="sc-hint" style="margin-bottom:10px;">Engagement rate divides total likes and comments by current channel followers. Instagram requires sign in to view post counts.</p>
+    <div class="all-wrap">
+      <table class="all-table">
+        <thead>
+          <tr>
+            <th>CHANNEL</th>
+            <th class="num">FOLLOWERS</th>
+            <th>SAMPLE</th>
+            <th class="num">LIKES</th>
+            <th class="num">COMMENTS</th>
+            <th class="num">TOTAL ENG</th>
+            <th class="num">ENG RATE</th>
+          </tr>
+        </thead>
+        <tbody id="engRows"></tbody>
+      </table>
+    </div>
+    <div class="all-mobile" id="engMobile"></div>
+  </section>
+
+  <section class="split-social">
+    <form class="card form-grid" id="socForm">
+      <h2>Log weekly followers</h2>
+      <p class="sc-hint">Enter current follower counts for the week. Changes calculate automatically against the prior week.</p>
+      <label class="fld">Week ending date<input type="date" id="sDate" required></label>
+      <div class="form-2">
+        <label class="fld">Facebook<input type="number" id="sFb" min="0" step="1" placeholder="0" required></label>
+        <label class="fld">Instagram<input type="number" id="sIg" min="0" step="1" placeholder="0" required></label>
+      </div>
+      <div class="form-2">
+        <label class="fld">TikTok<input type="number" id="sTt" min="0" step="1" placeholder="0" required></label>
+        <label class="fld">Google<input type="number" id="sGg" min="0" step="1" placeholder="0" required></label>
+      </div>
+      <label class="fld">Note (optional)<input type="text" id="sNote" placeholder="Weekend brunch reel or promo"></label>
+      <div class="btn-row">
+        <button class="btn-primary" type="submit">Save week</button>
+        <button class="btn-sec" type="button" id="socExportCsv">Export CSV</button>
+        <button class="btn-sec" type="button" id="socExportJson">Export JSON</button>
+        <label class="btn-sec" style="display:inline-flex;align-items:center;cursor:pointer;">Import JSON<input type="file" id="socImportJson" accept=".json,application/json" hidden></label>
+      </div>
+    </form>
+
+    <div class="card">
+      <div class="soc-head-row">
+        <h2>Weekly follower log</h2>
+        <span class="meta" id="socCountLbl">0 weeks logged</span>
+      </div>
+      <div id="socEmpty" class="empty-box">No weeks logged yet. Enter your current counts for Facebook, Instagram, TikTok and Google to start tracking weekly gained and lost.</div>
+      <div class="all-wrap" id="socTableWrap" hidden>
+        <table class="all-table">
+          <thead>
+            <tr>
+              <th>WEEK</th>
+              <th class="num">TOTAL</th>
+              <th class="num">NET</th>
+              <th class="num">FACEBOOK</th>
+              <th class="num">INSTAGRAM</th>
+              <th class="num">TIKTOK</th>
+              <th class="num">GOOGLE</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="socRows"></tbody>
+        </table>
+      </div>
+      <div class="all-mobile" id="socMobile"></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Follower counts are stored locally in your browser and can be exported as CSV or JSON anytime. Weekly gained and lost compare each entry to the immediately preceding logged week. Guest claims and self entered follower counts are unverified. Internal use only.
+  </footer>
+</main>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal" id="modalBox">
+    <div class="m-top">
+      <h2 id="mTitle"></h2>
+      <span class="badge" id="mTier"></span>
+      <span class="badge warn" id="mSmall" hidden>Small sample</span>
+      <span class="spacer"></span>
+      <button class="m-close" id="mClose" type="button" aria-label="Close modal">X</button>
+    </div>
+    <p class="meta" id="mBase"></p>
+    <div class="m-metrics" id="mMetrics"></div>
+    <p id="mRead" style="margin:0;font-size:14px;"></p>
+    <div>
+      <div class="sec-lbl">WHAT IS WORKING</div>
+      <ul class="gv-list" id="mWork"></ul>
+      <div class="sec-lbl bad">WHAT IS BREAKING</div>
+      <ul class="gv-list" id="mBreak"></ul>
+    </div>
+    <p class="meta" id="mAll"></p>
+    <div class="m-nav">
+      <button class="m-btn" id="mPrev" type="button">Previous</button>
+      <button class="m-btn" id="mNext" type="button">Next</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const STORES = [
+  {code:"mi",name:"Milford",avg:4.88,s5:95.0,s3:0.8,low:2.5,rev:120,tier:"Strong",small:false,comb:4.41,comb_tot:1084,g_avg:4.52,g_tot:859,g_low:8.7,y_r:4.0,y_c:225,b_avg:4.89,b_low:2.4,b_rev:123,rank60:1,rank_all:5,read:"4.88 on 120 reviews with 2.5% low, holding the top spot in the group and nearly flat against 4.89 on 12.14.26.",working:["Server Angie named in 73 reviews, Ashley in 15, Katie in 5","Friendly and attentive service appears in 82 reviews","109 of 114 Google reviews are 5 star, plus 5 of 6 on Yelp","Room atmosphere praised in 12 reviews and gluten free or vegan options in 6"],breaking:["One 1 star Google review over dry eggs, greasy bacon and potatoes","One 2 star Google review citing wilted arugula and burnt hash browns","One 3 star Yelp review calling pumpkin pancakes overly spiced or burnt","Wait time and food temperature each appear in 2 reviews"]},
+  {code:"ok",name:"Okemos",avg:4.83,s5:93.5,s3:3.0,low:2.4,rev:168,tier:"Strong",small:false,comb:4.45,comb_tot:2358,g_avg:4.55,g_tot:2001,g_low:7.9,y_r:3.9,y_c:357,b_avg:4.82,b_low:2.3,b_rev:171,rank60:2,rank_all:3,read:"4.83 on 168 reviews with 2.4% low, edging up from 4.82 and posting the lowest 1 and 2 star share in the group.",working:["Server Riley named in 13 reviews, Collin or Colin in 5, Melanie in 3","Friendly service comes up in 71 reviews and atmosphere in 30","152 of 162 Google reviews are 5 star, plus 5 of 6 on Yelp","Allergy and vegan care praised in 8 reviews, cinnamon roll in 4"],breaking:["Wait time appears in 6 reviews, including a 30 minute pickup wait","Three 1 star Google reviews cite cold or burnt plates and wrong takeout","Portions called small for the price in 2 reviews","Coffee comments appear in 5 reviews"]},
+  {code:"nl",name:"Northland",avg:4.57,s5:80.5,s3:2.3,low:6.9,rev:87,tier:"Average",small:false,comb:4.36,comb_tot:626,g_avg:4.46,g_tot:535,g_low:9.2,y_r:3.8,y_c:91,b_avg:4.63,b_low:6.2,b_rev:97,rank60:3,rank_all:7,read:"4.57 on 87 reviews with 6.9% low, slipping from 4.63 and 6.2% low as five Google 1 star ratings keep it just shy of Strong.",working:["Server Kyra named in 6 reviews and Blair in 1","Friendly service praised in 16 reviews and atmosphere in 6","69 of 85 Google reviews are 5 star","Seasonal specials and scratch hollandaise highlighted by guests"],breaking:["One 1 star Yelp allergen claim alleging a pancake reaction after reassurance","Five 1 star Google reviews cite cold entrees, wrong orders and slow pacing","One 3 star Google review reports spilled food and a hair in an omelette","Wait time appears in 4 reviews"]},
+  {code:"eb",name:"East Beltline",avg:4.56,s5:79.5,s3:2.6,low:7.7,rev:39,tier:"Average",small:false,comb:4.43,comb_tot:4919,g_avg:4.52,g_tot:3790,g_low:5.8,y_r:4.1,y_c:1129,b_avg:4.58,b_low:7.5,b_rev:40,rank60:4,rank_all:4,read:"4.56 on 39 reviews with 7.7% low, nearly flat against 4.58 on 12.14.26 with strong Yelp volume carrying the average.",working:["7 of 8 Yelp reviews and 24 of 31 Google reviews are 5 star","Friendly service praised in 15 reviews and generous portions in 4","Servers Stephanie, Melanie, Bailey and Baileigh each named once","Gluten free and allergy care praised in 3 reviews"],breaking:["Unverified 1 star Google claim of raw chicken with no response","One 1 star Google review calling an Americano watered down","One 2 star Google review frustrated that online waitlist required check in inside","Cold food noted in a 3 star review and seating by the door felt chilly"]},
+  {code:"gv",name:"Grandville",avg:4.55,s5:79.3,s3:6.9,low:6.9,rev:29,tier:"Average",small:false,comb:4.48,comb_tot:4000,g_avg:4.55,g_tot:3241,g_low:5.2,y_r:4.2,y_c:759,b_avg:4.62,b_low:6.9,b_rev:29,rank60:5,rank_all:2,read:"4.55 on 29 reviews with 6.9% low, down slightly from 4.62 on 12.14.26 as two Yelp low ratings offset strong Google scores.",working:["18 of 21 Google reviews are 5 star, plus 5 of 8 on Yelp","Servers Victoria (2), Jess (1) and Annabelle (1) praised for allergy care and speed","Friendly service appears in 11 reviews and cleanliness or vibe in 4","Fresh squeezed orange juice and monkey bread highlighted"],breaking:["One 1 star Yelp takeout review citing missing sides, burnt hash browns and a rough handoff","One 2 star Yelp review over undercooked eggs even after a remake","Two 3 star reviews note bland gravy and lukewarm plates during busy hours"]},
+  {code:"wl",name:"Westland",avg:4.53,s5:76.5,s3:5.9,low:5.9,rev:34,tier:"Average",small:false,comb:4.25,comb_tot:4338,g_avg:4.35,g_tot:3312,g_low:9.7,y_r:3.9,y_c:1026,b_avg:4.56,b_low:5.9,b_rev:34,rank60:6,rank_all:12,read:"4.53 on 34 reviews with 5.9% low, holding steady against 4.56 on 12.14.26 and meeting the 7% low target.",working:["24 of 31 Google reviews and 2 of 3 Yelp reviews are 5 star","Friendly service appears in 15 reviews and atmosphere in 6","Servers Tenley (2), Brittany (1) and Isabella (1) praised for accommodation","Gluten free and vegan options highlighted in 4 reviews"],breaking:["One unverified 1 star Google pickup complaint claiming tampered food after a wait","One 1 star Google review over a 25 minute food wait while later tables ate first","One 3 star Google review noting a server did not check back during the meal","One 4 star guest asked for more gravy on the biscuits"]},
+  {code:"kz",name:"Kalamazoo",avg:4.45,s5:76.3,s3:2.6,low:10.5,rev:38,tier:"Average",small:false,comb:4.11,comb_tot:3251,g_avg:4.20,g_tot:2535,g_low:13.2,y_r:3.8,y_c:716,b_avg:4.36,b_low:12.8,b_rev:39,rank60:7,rank_all:14,read:"4.45 on 38 reviews with 10.5% low, up from 4.36 and 12.8% low as strong Google 5 star volume lifted the average.",working:["26 of 34 Google reviews and 3 of 4 Yelp reviews are 5 star","Friendly service appears in 20 reviews, naming Cassie or Cassandra (3) and Victor (1)","Fast seating, allergy care and atmosphere each praised in 3 reviews","Breakfast execution and cooked to order plates highlighted"],breaking:["One 1 star Google review citing a 30 minute late pickup and a hair in an omelette","One 1 star Google complaint about no card or tap payment and ATM fees","One 2 star Google review missing sauerkraut, silverware and timely check","Wait time appears in 4 reviews"]},
+  {code:"gb",name:"Grand Blanc",avg:4.23,s5:69.2,s3:7.6,low:14.6,rev:185,tier:"Average",small:false,comb:4.23,comb_tot:185,g_avg:4.26,g_tot:179,g_low:14.0,y_r:3.5,y_c:6,b_avg:4.26,b_low:13.9,b_rev:173,rank60:8,rank_all:11,read:"4.23 on 185 reviews with 14.6% low, down slightly from 4.26 as six newly indexed Yelp reviews joined 179 Google reviews since the 11.16.26 opening.",working:["125 of 179 Google reviews and 3 of 6 Yelp reviews are 5 star","Friendly service appears in 23 reviews, naming Madison (2), Lyric (1) and Brooklyn (1)","Atmosphere praised in 10 reviews and hash or tots in 6","Cinnamon roll and French toast praised even by mixed reviewers"],breaking:["Wait time and waitlist confusion appear in 9 text reviews, up to 90 minutes","Price and portion value raised in 7 reviews, mostly 1 to 3 star","Cold, underdone or overcooked plates in 5 reviews, including hollandaise and corned beef","One 1 star Yelp claim of unequal seating treatment and one dirty table report"]},
+  {code:"gh",name:"Grand Haven",avg:4.18,s5:72.7,s3:9.1,low:18.2,rev:11,tier:"Average",small:true,comb:4.29,comb_tot:1007,g_avg:4.35,g_tot:844,g_low:10.8,y_r:4.0,y_c:163,b_avg:4.25,b_low:16.7,b_rev:12,rank60:9,rank_all:9,read:"4.18 on 11 reviews with 18.2% low, down from 4.25 on 12.14.26 on a small sample with zero Yelp reviews in 60 days.",working:["8 of 11 Google reviews are 5 star","Friendly service praised in 5 reviews, even on a 2 star visit","Celiac accommodation and cozy atmosphere praised by out of town guests"],breaking:["One 1 star Google delivery missing syrup and jelly with poor juice","One 2 star Google review citing a slow wrong order in a quiet room","One 3 star Google review upset over the price and taste of a 16 ounce coffee"]},
+  {code:"bc",name:"Byron Center",avg:4.17,s5:66.7,s3:0.0,low:16.7,rev:18,tier:"Average",small:true,comb:4.53,comb_tot:385,g_avg:4.68,g_tot:303,g_low:5.3,y_r:4.0,y_c:82,b_avg:4.35,b_low:11.8,b_rev:17,rank60:10,rank_all:1,read:"4.17 on 18 reviews with 16.7% low, down from 4.35 on 12.14.26 on a small sample as three 1 star ratings weighed on the score.",working:["12 of 17 Google reviews are 5 star","Servers Andrea (2) and Carly (1) praised for warmth and hospitality","Service appears in 6 reviews and family friendly decor in 2","Coffee and corned beef benedict praised by regulars"],breaking:["One 1 star Google review over a 40 minute wait in a nearly empty room and poor pancakes","One 1 star Google review citing high prices and bland Monte Cristo","One 1 star Yelp review calling portions stingy after paying extra","One 4 star guest noted burnt hash browns"]},
+  {code:"pl",name:"Plainfield",avg:4.08,s5:64.0,s3:8.0,low:16.0,rev:25,tier:"Trouble",small:false,comb:4.33,comb_tot:2648,g_avg:4.41,g_tot:2123,g_low:8.2,y_r:4.0,y_c:525,b_avg:4.08,b_low:16.0,b_rev:25,rank60:11,rank_all:8,read:"4.08 on 25 reviews with 16.0% low, holding flat against 12.14.26 and staying in Trouble under the 4.1 star floor.",working:["13 of 17 Google reviews and 3 of 5 Yelp reviews are 5 star","Servers Bridget and Mia L praised for helpful, attentive service","Seasonal Biscoff latte, cranberry crepes and gluten free options praised","Cute vintage vibe highlighted even in mixed feedback"],breaking:["One 1 star Yelp review citing a 20 minute seating wait in a quiet room and lukewarm coffee","One 1 star Google review reporting slow late afternoon service, broken yolk and raw hash browns","Two 1 star Google reviews citing rising prices paired with lower food quality","One 3 star Yelp review calling chicken and waffles underwhelming"]},
+  {code:"ho",name:"Holland",avg:4.00,s5:60.7,s3:3.6,low:21.4,rev:28,tier:"Trouble",small:false,comb:4.38,comb_tot:2241,g_avg:4.47,g_tot:1711,g_low:7.5,y_r:4.1,y_c:530,b_avg:3.89,b_low:25.0,b_rev:28,rank60:12,rank_all:6,read:"4.00 on 28 reviews with 21.4% low, improving from 3.89 and 25.0% low on 12.14.26 while staying in Trouble above 20% low.",working:["15 of 23 Google reviews and 2 of 5 Yelp reviews are 5 star","Gluten free and dairy free choices praised in 8 reviews, led by cinnamon roll and breakfast lasagna","Friendly service appears in 10 reviews and catering ease highlighted","Hash and chai tea praised by repeat guests"],breaking:["One unverified 2 star delivery claim of onions added to a quesadilla despite removal request","One 1 star Google review reporting burnt breakfast lasagna and grey eggs","One 1 star Yelp review citing an uncleaned table, 45 minute wait and wrong delivery","One 3 star Google review citing broken hollandaise and overcooked poached eggs"]},
+  {code:"aa",name:"Ann Arbor",avg:3.97,s5:60.6,s3:12.1,low:21.2,rev:33,tier:"Trouble",small:false,comb:4.18,comb_tot:2379,g_avg:4.27,g_tot:1587,g_low:12.7,y_r:4.0,y_c:792,b_avg:3.92,b_low:23.7,b_rev:38,rank60:13,rank_all:13,read:"3.97 on 33 reviews with 21.2% low, edging up from 3.92 and 23.7% low on 12.14.26 while remaining in Trouble.",working:["16 of 26 Google reviews and 4 of 7 Yelp reviews are 5 star","Friendly service appears in 19 reviews and atmosphere in 10","Servers Halley and Alexandra each named positively","Allergy care and portions praised in 2 reviews each"],breaking:["Wait time and slow service appear in 8 reviews, including 45 minute waits and no coffee refills","Food described as bland or small for the price in 4 low reviews","Cold hash browns and dry cinnamon roll texture noted in 2 and 3 star reviews","One 2 star review raised illness concerns after dining"]},
+  {code:"gl",name:"Grand Ledge",avg:3.73,s5:56.7,s3:6.7,low:33.3,rev:30,tier:"Trouble",small:false,comb:4.27,comb_tot:384,g_avg:4.35,g_tot:352,g_low:12.8,y_r:3.4,y_c:32,b_avg:3.76,b_low:33.3,b_rev:33,rank60:14,rank_all:10,read:"3.73 on 30 reviews with 33.3% low, staying last in the group and flat on low share against 3.76 and 33.3% on 12.14.26.",working:["16 of 28 Google reviews and 1 of 2 Yelp reviews are 5 star","Server Crystal named positively and friendly service in 9 reviews","French toast and variety praised by 5 star regulars"],breaking:["Cold, bland or under seasoned food across multiple 1 and 2 star visits","Chef guest reported broken hollandaise on two straight visits","Online order delayed 40 minutes past promised time and missing Nutella or sandwich items","Coffee called undrinkable in a 2 star Yelp review and dirty dining room noted"]}
+];
+
+/* Tab Switching */
+const tabBtns = [document.getElementById('tabBtnReviews'), document.getElementById('tabBtnSocial')];
+const tabPanels = [document.getElementById('panelReviews'), document.getElementById('panelSocial')];
+tabBtns.forEach((btn, idx) => {
+  btn.addEventListener('click', () => {
+    tabBtns.forEach((b, i) => b.setAttribute('aria-selected', i === idx ? 'true' : 'false'));
+    tabPanels.forEach((p, i) => p.hidden = i !== idx);
+  });
 });
-const tb=document.querySelector('#at tbody');
-[...S].sort((a,b)=>a.allrank-b.allrank).forEach(s=>{
- const up=s.a>s.at.c?' <span class="up" title="60 day beats all time">&#9650;</span>':'';
- const tr=document.createElement('tr');
- tr.innerHTML='<td>'+s.allrank+'. '+s.n+'</td><td>'+f2(s.at.c)+'</td><td>'+f2(s.at.g)+' on '+s.at.gn.toLocaleString()+'</td><td class="'+(s.at.gl>7?'red':'')+'">'+f1(s.at.gl)+'%</td><td>'+(s.at.y?s.at.y.toFixed(1)+' on '+s.at.yn.toLocaleString():'none yet')+'</td><td>'+f2(s.a)+up+'</td>';
- tb.appendChild(tr);
+
+/* Review Snapshot Rendering */
+document.getElementById('scoreRows').innerHTML = STORES.map((s, i) => {
+  const barCol = s.tier === 'Strong' ? '#3F7A2C' : (s.tier === 'Trouble' ? '#C4161C' : '#17616E');
+  const wPct = Math.max(0, Math.min(100, (s.avg / 5.0) * 100));
+  return `<tr class="sc-row" data-idx="${i}" tabindex="0" role="button" aria-label="Open ${s.name} details">
+    <td class="sc-name">${s.name}</td>
+    <td class="sc-bar-cell"><div class="bar-track"><div class="bar-fill" style="width:${wPct.toFixed(1)}%;background:${barCol}"></div><div class="target-line" style="left:90%" title="Target 4.5"></div></div></td>
+    <td class="num ${s.avg < 4.5 ? 'miss' : ''}">${s.avg.toFixed(2)}</td>
+    <td class="num ${s.s5 < 86 ? 'miss' : ''}">${Math.round(s.s5)}%</td>
+    <td class="num ${s.s3 > 2 ? 'miss' : ''}">${Math.round(s.s3)}%</td>
+    <td class="num ${s.low > 7 ? 'miss' : ''}">${s.low.toFixed(1)}%</td>
+    <td class="num"><span class="${s.small ? 'rev-small' : ''}">${s.rev}</span></td>
+  </tr>`;
+}).join('');
+
+document.getElementById('scoreMobile').innerHTML = STORES.map((s, i) => {
+  const barCol = s.tier === 'Strong' ? '#3F7A2C' : (s.tier === 'Trouble' ? '#C4161C' : '#17616E');
+  const wPct = Math.max(0, Math.min(100, (s.avg / 5.0) * 100));
+  return `<button type="button" class="sc-mcard" data-idx="${i}">
+    <div class="sc-mtop">
+      <span class="sc-mname">${s.name}</span>
+      <span class="sc-mright">
+        <span class="sc-mavg ${s.avg < 4.5 ? 'miss' : ''}">${s.avg.toFixed(2)}</span>
+        <span class="sc-mrev ${s.small ? 'rev-small' : ''}">${s.rev} rev</span>
+      </span>
+    </div>
+    <div class="bar-track"><div class="bar-fill" style="width:${wPct.toFixed(1)}%;background:${barCol}"></div><div class="target-line" style="left:90%"></div></div>
+    <div class="sc-mmeta">
+      <span>5 star <b class="${s.s5 < 86 ? 'miss' : ''}">${Math.round(s.s5)}%</b></span>
+      <span>3 star <b class="${s.s3 > 2 ? 'miss' : ''}">${Math.round(s.s3)}%</b></span>
+      <span>Low <b class="${s.low > 7 ? 'miss' : ''}">${s.low.toFixed(1)}%</b></span>
+    </div>
+  </button>`;
+}).join('');
+
+const allSorted = [...STORES].sort((a, b) => a.rank_all - b.rank_all);
+document.getElementById('allRows').innerHTML = allSorted.map(s => `<tr>
+  <td>${s.rank_all}. ${s.name}</td>
+  <td class="num"><b>${s.comb.toFixed(2)}</b></td>
+  <td>${s.g_avg.toFixed(2)} on ${s.g_tot.toLocaleString()}</td>
+  <td class="num">${s.g_low.toFixed(1)}%</td>
+  <td>${s.y_c ? `${s.y_r.toFixed(1)} on ${s.y_c.toLocaleString()}` : 'none yet'}</td>
+  <td class="num"><b>${s.avg.toFixed(2)}</b> ${s.avg > s.comb ? '<span class="up-arr" title="60 day beats all time">&#9650;</span>' : ''}</td>
+</tr>`).join('') + `<tr class="sum-row"><td><b>All 14</b></td><td class="num"><b>4.33</b></td><td colspan="3" class="muted">29,805 total reviews</td><td class="num"><b>4.49</b> <span class="up-arr">&#9650;</span></td></tr>`;
+
+document.getElementById('allMobile').innerHTML = allSorted.map(s => `<div class="at-mcard">
+  <div class="at-mtop">
+    <span class="at-mname">${s.rank_all}. ${s.name}</span>
+    <span class="at-mcomb">${s.comb.toFixed(2)} all time</span>
+  </div>
+  <div class="at-mgrid">
+    <span>Google <b>${s.g_avg.toFixed(2)}</b> (${s.g_tot.toLocaleString()})</span>
+    <span>60 day <b>${s.avg.toFixed(2)}</b> ${s.avg > s.comb ? '<span class="up-arr">&#9650;</span>' : ''}</span>
+    <span>Yelp <b>${s.y_c ? `${s.y_r.toFixed(1)} (${s.y_c.toLocaleString()})` : 'none yet'}</b></span>
+    <span>G low <b>${s.g_low.toFixed(1)}%</b></span>
+  </div>
+</div>`).join('') + `<div class="at-mcard sum">
+  <div class="at-mtop">
+    <span class="at-mname">All 14</span>
+    <span class="at-mcomb">4.33 all time</span>
+  </div>
+  <div class="at-mgrid">
+    <span>Total <b>29,805 reviews</b></span>
+    <span>60 day <b>4.49</b> <span class="up-arr">&#9650;</span></span>
+  </div>
+</div>`;
+
+/* Modal */
+let curIdx = 0;
+const bd = document.getElementById('modalBackdrop');
+function openModal(idx) {
+  curIdx = (idx + STORES.length) % STORES.length;
+  const s = STORES[curIdx];
+  document.getElementById('mTitle').textContent = s.name;
+  const tEl = document.getElementById('mTier');
+  tEl.textContent = s.tier;
+  tEl.className = 'badge ' + (s.tier === 'Strong' ? 'ok' : (s.tier === 'Trouble' ? 'bad' : 'info'));
+  document.getElementById('mSmall').hidden = !s.small;
+  document.getElementById('mBase').textContent = `12.14: ${s.b_avg.toFixed(2)} stars, ${s.b_low.toFixed(1)}% low, ${s.b_rev} reviews. Rank ${s.rank60} of 14 on 60 day stars.`;
+  document.getElementById('mMetrics').innerHTML = `
+    <div class="mm"><b class="${s.avg < 4.5 ? 'miss' : ''}">${s.avg.toFixed(2)}</b><span>Stars 60 days</span></div>
+    <div class="mm"><b class="${s.s5 < 86 ? 'miss' : ''}">${s.s5.toFixed(1)}%</b><span>5 star, target 86%</span></div>
+    <div class="mm"><b class="${s.s3 > 2 ? 'miss' : ''}">${s.s3.toFixed(1)}%</b><span>3 star, target 2%</span></div>
+    <div class="mm"><b class="${s.low > 7 ? 'miss' : ''}">${s.low.toFixed(1)}%</b><span>1 and 2 star, target 7%</span></div>
+    <div class="mm"><b class="${s.small ? 'rev-small' : ''}">${s.rev}</b><span>Reviews</span></div>
+    <div class="mm"><b>${s.comb.toFixed(2)}</b><span>All time, rank ${s.rank_all}</span></div>
+  `;
+  document.getElementById('mRead').textContent = s.read;
+  document.getElementById('mWork').innerHTML = s.working.map(x => `<li>${x}</li>`).join('');
+  document.getElementById('mBreak').innerHTML = s.breaking.map(x => `<li>${x}</li>`).join('');
+  const yTxt = s.y_c ? `Yelp ${s.y_r.toFixed(1)} on ${s.y_c.toLocaleString()}` : 'no Yelp page yet';
+  document.getElementById('mAll').textContent = `All time: Google ${s.g_avg.toFixed(2)} on ${s.g_tot.toLocaleString()} (${s.g_low.toFixed(1)}% low), ${yTxt}.`;
+  bd.classList.add('open');
+}
+
+document.querySelectorAll('.sc-row, .sc-mcard').forEach(el => {
+  const i = Number(el.dataset.idx);
+  el.addEventListener('click', () => openModal(i));
+  el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(i); } });
 });
-const tr=document.createElement('tr');tr.innerHTML='<td><b>All 14</b></td><td><b>'+f2(G.comb)+'</b></td><td colspan="3"></td><td><b>'+f2(G.a)+'</b>'+(G.a>G.comb?' <span class="up">&#9650;</span>':'')+'</td>';tb.appendChild(tr);
-const dg=document.getElementById('dg');
-S.forEach(s=>{const d=document.createElement('div');d.className='dc';d.innerHTML=detail(s,true);dg.appendChild(d)});
-let cur=0;const ov=document.getElementById('ov'),pc=document.getElementById('pc');
-function show(i){cur=(i+S.length)%S.length;pc.innerHTML=detail(S[cur]);pc.parentElement.scrollTop=0}
-function openPop(i){show(i);ov.classList.add('on');ov.setAttribute('aria-hidden','false')}
-function closePop(){ov.classList.remove('on');ov.setAttribute('aria-hidden','true')}
-document.getElementById('pv').onclick=()=>show(cur-1);
-document.getElementById('nx').onclick=()=>show(cur+1);
-document.querySelector('.pop .x').onclick=closePop;
-ov.addEventListener('click',e=>{if(e.target===ov)closePop()});
-document.addEventListener('keydown',e=>{if(!ov.classList.contains('on'))return;if(e.key==='Escape')closePop();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
-</script></body></html>
+document.getElementById('mClose').addEventListener('click', () => bd.classList.remove('open'));
+document.getElementById('mPrev').addEventListener('click', () => openModal(curIdx - 1));
+document.getElementById('mNext').addEventListener('click', () => openModal(curIdx + 1));
+bd.addEventListener('click', e => { if (e.target === bd) bd.classList.remove('open'); });
+document.addEventListener('keydown', e => {
+  if (!bd.classList.contains('open')) return;
+  if (e.key === 'Escape') bd.classList.remove('open');
+  if (e.key === 'ArrowLeft') openModal(curIdx - 1);
+  if (e.key === 'ArrowRight') openModal(curIdx + 1);
+});
+
+/* Print Cards for 3 Page PDF */
+(function renderPrintCards() {
+  const pc = document.getElementById('printCards');
+  if (!pc || typeof STORES === 'undefined') return;
+  pc.innerHTML = STORES.map(s => {
+    const cls = s.tier === 'Strong' ? 'pill-strong' : (s.tier === 'Trouble' ? 'pill-trouble' : 'pill-avg');
+    const wList = (s.working || []).map(x => `<li>${x}</li>`).join('');
+    const bList = (s.breaking || []).map(x => `<li>${x}</li>`).join('');
+    const yTxt = s.y_r ? `${s.y_r.toFixed(1)} (${s.y_c.toLocaleString()})` : 'No page yet';
+    return `<article class="p-card">
+      <div class="p-top">
+        <span class="p-name">${s.name}</span>
+        <span class="pill ${cls}">${s.tier}</span>
+      </div>
+      <div class="p-grid">
+        <div class="p-box"><span>60 day stars</span><b>${s.avg.toFixed(2)}</b></div>
+        <div class="p-box"><span>5 star</span><b>${s.s5.toFixed(1)}%</b></div>
+        <div class="p-box"><span>Low share</span><b>${s.low.toFixed(1)}%</b></div>
+        <div class="p-box"><span>3 star</span><b>${s.s3.toFixed(1)}%</b></div>
+        <div class="p-box"><span>Reviews</span><b>${s.rev}</b></div>
+        <div class="p-box"><span>All time</span><b>${s.comb.toFixed(2)}</b></div>
+      </div>
+      <div class="p-base">vs 12.14.26: ${s.b_avg.toFixed(2)} stars, ${s.b_low.toFixed(1)}% low, ${s.b_rev} rev</div>
+      <div class="p-sec"><b>Read:</b> ${s.read}</div>
+      <div class="p-sec"><b>Working:</b><ul>${wList}</ul></div>
+      <div class="p-sec"><b>Breaking:</b><ul>${bList}</ul></div>
+      <div class="p-all">Google ${s.g_avg.toFixed(2)} (${s.g_tot.toLocaleString()}) | Yelp ${yTxt}</div>
+    </article>`;
+  }).join('');
+})();
+
+/* Social Media Follower Tracker */
+const SOC_KEY = 'ah_social_followers_v2';
+const SOC_DEFAULT = [
+  {
+    date: '2026-12-16',
+    fb: 7300,
+    ig: 19100,
+    tt: 1995,
+    gg: 245,
+    note: 'Live pull 12.16.26 across Facebook, Instagram, TikTok and YouTube'
+  }
+];
+const CHANNELS = [
+  { key: 'fb', label: 'Facebook', sub: '@AnnasHouseRestaurants (legacy @annashouseus 1,700)' },
+  { key: 'ig', label: 'Instagram', sub: '@annashouseus (112 following)' },
+  { key: 'tt', label: 'TikTok', sub: '@annashouseus (12.6K likes)' },
+  { key: 'gg', label: 'Google (YouTube)', sub: 'YouTube subscribers (Maps removed public followers)' }
+];
+let socLog = [];
+try {
+  const raw = localStorage.getItem(SOC_KEY);
+  socLog = raw ? JSON.parse(raw) : [...SOC_DEFAULT];
+} catch {
+  socLog = [...SOC_DEFAULT];
+}
+if (!Array.isArray(socLog) || socLog.length === 0) socLog = [...SOC_DEFAULT];
+
+function fmtDelta(d, withWord) {
+  if (d === null || d === undefined) return { text: 'Baseline 12.16.26', cls: 'flat' };
+  if (d > 0) return { text: `+${d.toLocaleString()}${withWord ? ' gained' : ''}`, cls: 'up' };
+  if (d < 0) return { text: `${Math.abs(d).toLocaleString()} lost`, cls: 'down' };
+  return { text: withWord ? 'No change' : '0', cls: 'flat' };
+}
+
+function saveSoc() {
+  socLog.sort((a, b) => a.date.localeCompare(b.date));
+  try { localStorage.setItem(SOC_KEY, JSON.stringify(socLog)); } catch {}
+}
+
+function renderSocial() {
+  const n = socLog.length;
+  document.getElementById('socCountLbl').textContent = `${n} ${n === 1 ? 'week' : 'weeks'} logged`;
+  document.getElementById('socEmpty').hidden = n > 0;
+  document.getElementById('socTableWrap').hidden = n === 0;
+  document.getElementById('socMobile').hidden = n === 0;
+
+  const latest = n ? socLog[n - 1] : null;
+  const prev = n > 1 ? socLog[n - 2] : null;
+
+  if (latest) {
+    const tot = latest.fb + latest.ig + latest.tt + latest.gg;
+    const pTot = prev ? (prev.fb + prev.ig + prev.tt + prev.gg) : null;
+    const dTot = pTot !== null ? tot - pTot : null;
+    const dInfo = fmtDelta(dTot, true);
+    document.getElementById('socTldr').textContent = pTot !== null
+      ? `Total public followers sit at ${tot.toLocaleString()} as of ${latest.date}, ${dInfo.text} compared to ${prev.date}.`
+      : `Live pull on ${latest.date} found ${tot.toLocaleString()} total public followers across Instagram (19,100), Facebook (7,300), TikTok (1,995) and Google YouTube (245). No prior week snapshot was on file, so 12.16.26 sets the baseline for future weekly gained and lost.`;
+    document.getElementById('sFb').value = latest.fb;
+    document.getElementById('sIg').value = latest.ig;
+    document.getElementById('sTt').value = latest.tt;
+    document.getElementById('sGg').value = latest.gg;
+  }
+
+  document.getElementById('socStats').innerHTML = CHANNELS.map(c => {
+    const val = latest ? latest[c.key] : 0;
+    const diff = (latest && prev) ? (latest[c.key] - prev[c.key]) : null;
+    const d = fmtDelta(diff, true);
+    return `<div class="stat">
+      <span>${c.label}</span>
+      <b>${latest ? val.toLocaleString() : '0'}</b>
+      <em class="${d.cls}">${latest ? d.text : 'No data yet'}</em>
+      <div class="meta" style="font-size:11px;margin-top:4px;line-height:1.3;">${c.sub}</div>
+    </div>`;
+  }).join('');
+
+  const desc = [...socLog].map((row, idx) => {
+    const pr = idx > 0 ? socLog[idx - 1] : null;
+    const tot = row.fb + row.ig + row.tt + row.gg;
+    const pTot = pr ? (pr.fb + pr.ig + pr.tt + pr.gg) : null;
+    return { row, idx, pr, tot, net: pTot !== null ? tot - pTot : null };
+  }).reverse();
+
+  document.getElementById('socRows').innerHTML = desc.map(({ row, idx, pr, tot, net }) => {
+    const nInfo = fmtDelta(net, false);
+    const cells = CHANNELS.map(c => {
+      const df = pr ? fmtDelta(row[c.key] - pr[c.key], false) : null;
+      const badge = df ? `<span class="delta-pill ${df.cls}">${df.text}</span>` : '';
+      return `<td class="num">${row[c.key].toLocaleString()}${badge}</td>`;
+    }).join('');
+    return `<tr>
+      <td><b>${row.date}</b>${row.note ? `<div class="meta" style="font-size:11px;">${row.note.replace(/[<>&"]/g, '')}</div>` : ''}</td>
+      <td class="num"><b>${tot.toLocaleString()}</b></td>
+      <td class="num"><span class="delta-pill ${nInfo.cls}">${nInfo.text}</span></td>
+      ${cells}
+      <td class="num"><button type="button" class="btn-del" data-del="${idx}">Remove</button></td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('socMobile').innerHTML = desc.map(({ row, idx, pr, tot, net }) => {
+    const nInfo = fmtDelta(net, true);
+    const chHtml = CHANNELS.map(c => {
+      const df = pr ? fmtDelta(row[c.key] - pr[c.key], false) : null;
+      return `<span>${c.label} <b>${row[c.key].toLocaleString()}</b>${df ? ` <em class="${df.cls}" style="font-style:normal;">(${df.text})</em>` : ''}</span>`;
+    }).join('');
+    return `<div class="at-mcard">
+      <div class="at-mtop">
+        <span class="at-mname">${row.date}</span>
+        <span class="delta-pill ${nInfo.cls}">${nInfo.text}</span>
+      </div>
+      <div class="at-mmeta">Total ${tot.toLocaleString()}${row.note ? ' | ' + row.note.replace(/[<>&"]/g, '') : ''}</div>
+      <div class="at-mmeta" style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:6px;">${chHtml}</div>
+      <div style="margin-top:8px;"><button type="button" class="btn-del" data-del="${idx}">Remove</button></div>
+    </div>`;
+  }).join('');
+}
+
+document.getElementById('sDate').value = new Date().toISOString().slice(0, 10);
+
+document.getElementById('socForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const date = document.getElementById('sDate').value;
+  if (!date) return;
+  const entry = {
+    date,
+    fb: Math.max(0, parseInt(document.getElementById('sFb').value, 10) || 0),
+    ig: Math.max(0, parseInt(document.getElementById('sIg').value, 10) || 0),
+    tt: Math.max(0, parseInt(document.getElementById('sTt').value, 10) || 0),
+    gg: Math.max(0, parseInt(document.getElementById('sGg').value, 10) || 0),
+    note: document.getElementById('sNote').value.trim()
+  };
+  const existingIdx = socLog.findIndex(r => r.date === date);
+  if (existingIdx >= 0) socLog[existingIdx] = entry;
+  else socLog.push(entry);
+  saveSoc();
+  document.getElementById('sNote').value = '';
+  renderSocial();
+});
+
+document.getElementById('panelSocial').addEventListener('click', e => {
+  const btn = e.target.closest('[data-del]');
+  if (!btn) return;
+  const idx = Number(btn.dataset.del);
+  if (!Number.isNaN(idx)) {
+    socLog.splice(idx, 1);
+    saveSoc();
+    renderSocial();
+  }
+});
+
+document.getElementById('socExportCsv').addEventListener('click', () => {
+  const header = 'date,total,facebook,instagram,tiktok,google,note';
+  const lines = socLog.map(r => {
+    const tot = r.fb + r.ig + r.tt + r.gg;
+    const note = '"' + String(r.note || '').replace(/"/g, '""') + '"';
+    return [r.date, tot, r.fb, r.ig, r.tt, r.gg, note].join(',');
+  });
+  const blob = new Blob([[header, ...lines].join('\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'annas_house_social_followers.csv';
+  a.click();
+});
+
+document.getElementById('socExportJson').addEventListener('click', () => {
+  const blob = new Blob([JSON.stringify(socLog, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'annas_house_social_followers.json';
+  a.click();
+});
+
+document.getElementById('socImportJson').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      if (Array.isArray(parsed)) {
+        socLog = parsed.filter(r => r && r.date).map(r => ({
+          date: String(r.date),
+          fb: Number(r.fb) || 0,
+          ig: Number(r.ig) || 0,
+          tt: Number(r.tt) || 0,
+          gg: Number(r.gg) || 0,
+          note: String(r.note || '')
+        }));
+        saveSoc();
+        renderSocial();
+      }
+    } catch {}
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+});
+
+renderSocial();
+
+const ENG_DATA = [
+  { channel: 'Facebook', followers: 7300, sample: 'Last 5 posts (Dec 7 to Dec 15)', likes: 93, comments: 5, gated: false },
+  { channel: 'Instagram', followers: 19100, sample: 'Sign in needed for post counts', likes: null, comments: null, gated: true },
+  { channel: 'TikTok', followers: 1995, sample: 'Last 5 recent videos', likes: 21, comments: 0, gated: false },
+  { channel: 'Google (YouTube)', followers: 245, sample: 'Last 4 Dec Shorts', likes: 28, comments: 0, gated: false }
+];
+
+function renderEngagement() {
+  const measured = ENG_DATA.filter(d => !d.gated);
+  const mFol = measured.reduce((a, d) => a + d.followers, 0);
+  const totLikes = measured.reduce((a, d) => a + d.likes, 0);
+  const totComm = measured.reduce((a, d) => a + d.comments, 0);
+  const totEng = totLikes + totComm;
+  const engPct = mFol ? ((totEng / mFol) * 100).toFixed(2) : '0.00';
+
+  document.getElementById('engStats').innerHTML = `
+    <div class="stat"><span>Total likes</span><b>${totLikes.toLocaleString()}</b><em class="up">Facebook, TikTok, YouTube</em></div>
+    <div class="stat"><span>Total comments</span><b>${totComm.toLocaleString()}</b><em class="flat">Across measured posts</em></div>
+    <div class="stat"><span>Total engagement</span><b>${totEng.toLocaleString()}</b><em class="up">Likes plus comments</em></div>
+    <div class="stat"><span>Engagement rate</span><b>${engPct}%</b><em class="flat">Of ${mFol.toLocaleString()} measured followers</em></div>
+  `;
+
+  const rowsHtml = ENG_DATA.map(d => {
+    if (d.gated) {
+      return `<tr>
+        <td><b>${d.channel}</b></td>
+        <td class="num">${d.followers.toLocaleString()}</td>
+        <td><span class="meta">${d.sample}</span></td>
+        <td class="num"><span class="meta">Sign in</span></td>
+        <td class="num"><span class="meta">Sign in</span></td>
+        <td class="num"><span class="meta">Sign in</span></td>
+        <td class="num"><span class="meta">Sign in</span></td>
+      </tr>`;
+    }
+    const tot = d.likes + d.comments;
+    const pct = ((tot / d.followers) * 100).toFixed(2) + '%';
+    return `<tr>
+      <td><b>${d.channel}</b></td>
+      <td class="num">${d.followers.toLocaleString()}</td>
+      <td><span class="meta">${d.sample}</span></td>
+      <td class="num">${d.likes.toLocaleString()}</td>
+      <td class="num">${d.comments.toLocaleString()}</td>
+      <td class="num"><b>${tot.toLocaleString()}</b></td>
+      <td class="num"><b>${pct}</b></td>
+    </tr>`;
+  }).join('') + `<tr style="background:#F8F6F0;">
+    <td><b>Measured total</b></td>
+    <td class="num"><b>${mFol.toLocaleString()}</b></td>
+    <td><span class="meta">Excludes Instagram</span></td>
+    <td class="num"><b>${totLikes.toLocaleString()}</b></td>
+    <td class="num"><b>${totComm.toLocaleString()}</b></td>
+    <td class="num"><b>${totEng.toLocaleString()}</b></td>
+    <td class="num"><b>${engPct}%</b></td>
+  </tr>`;
+
+  document.getElementById('engRows').innerHTML = rowsHtml;
+
+  document.getElementById('engMobile').innerHTML = ENG_DATA.map(d => {
+    if (d.gated) {
+      return `<div class="at-mcard">
+        <div class="at-mtop"><span class="at-mname">${d.channel}</span><span class="meta">Sign in needed</span></div>
+        <div class="at-mmeta">${d.followers.toLocaleString()} followers | ${d.sample}</div>
+      </div>`;
+    }
+    const tot = d.likes + d.comments;
+    const pct = ((tot / d.followers) * 100).toFixed(2) + '%';
+    return `<div class="at-mcard">
+      <div class="at-mtop"><span class="at-mname">${d.channel}</span><b>${pct}</b></div>
+      <div class="at-mmeta">${d.followers.toLocaleString()} followers | ${d.sample}</div>
+      <div class="at-mmeta" style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:4px;">
+        <span>Likes <b>${d.likes.toLocaleString()}</b></span>
+        <span>Comments <b>${d.comments.toLocaleString()}</b></span>
+        <span>Total <b>${tot.toLocaleString()}</b></span>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+renderEngagement();
+</script>
+</body>
+</html>
